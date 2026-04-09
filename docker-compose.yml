@@ -1,0 +1,10 @@
+services:
+  otp:
+    image: opentripplanner/opentripplanner:latest
+    ports:
+      - "8090:8080"
+    volumes:
+      - ./otp:/var/opentripplanner
+    command: --build --serve
+    environment:
+      - JAVA_OPTS=-Xmx1g

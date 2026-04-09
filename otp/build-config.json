@@ -1,0 +1,13 @@
+{
+  "transit": [
+    {
+      "type": "gtfs",
+      "source": "file:///var/opentripplanner/nuup-bussii-gtfs.zip"
+    }
+  ],
+  "osm": [
+    {
+      "source": "file:///var/opentripplanner/greenland.osm.pbf"
+    }
+  ]
+}

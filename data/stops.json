@@ -1,0 +1,658 @@
+{
+  "1. Eqalugalinnguit": {
+    "stop_id": "1",
+    "stop_name": "Eqalugalinnguit",
+    "stop_ref": "1",
+    "osm_name": "Eqalugalinnguit",
+    "lat": 64.1887262,
+    "lon": -51.7116169
+  },
+  "10. H.J.Rinksvej": {
+    "stop_id": "10",
+    "stop_name": "H.J.Rinksvej",
+    "stop_ref": "10",
+    "osm_name": "H.J. Rinksvej",
+    "lat": 64.1774154,
+    "lon": -51.7310545
+  },
+  "11. Rasmuusseqarq": {
+    "stop_id": "11",
+    "stop_name": "Rasmuusseqarq",
+    "stop_ref": "11",
+    "osm_name": "Rasmuuseeqqap Aqqutaa",
+    "lat": 64.1788366,
+    "lon": -51.7401014
+  },
+  "12. Kuussuaq": {
+    "stop_id": "12",
+    "stop_name": "Kuussuaq",
+    "stop_ref": "12",
+    "osm_name": "Kuussuaq",
+    "lat": 64.1770262,
+    "lon": -51.74169
+  },
+  "13. Nuup Qeqqa": {
+    "stop_id": "13",
+    "stop_name": "Nuup Qeqqa",
+    "stop_ref": "13",
+    "osm_name": "Nuup Qeqqa",
+    "lat": 64.1750824,
+    "lon": -51.7366058
+  },
+  "13. Rasmuusseqarq": {
+    "stop_id": "13",
+    "stop_name": "Rasmuusseqarq",
+    "stop_ref": "13",
+    "osm_name": "Nuup Qeqqa",
+    "lat": 64.1750824,
+    "lon": -51.7366058
+  },
+  "14. Katersortarfik": {
+    "stop_id": "14",
+    "stop_name": "Katersortarfik",
+    "stop_ref": "14",
+    "osm_name": "Katersortafik",
+    "lat": 64.1735117,
+    "lon": -51.7380604
+  },
+  "15. N.I.": {
+    "stop_id": "15",
+    "stop_name": "N.I.",
+    "stop_ref": "15",
+    "osm_name": "N.I.",
+    "lat": 64.1719853,
+    "lon": -51.7353307
+  },
+  "16. Qatserisut": {
+    "stop_id": "16",
+    "stop_name": "Qatserisut",
+    "stop_ref": "16",
+    "osm_name": "Qatserisut",
+    "lat": 64.1705101,
+    "lon": -51.7311672
+  },
+  "17. Sarfaannguit": {
+    "stop_id": "17",
+    "stop_name": "Sarfaannguit",
+    "stop_ref": "17",
+    "osm_name": "Sarfaannguit",
+    "lat": 64.1794338,
+    "lon": -51.7225136
+  },
+  "18. Akunnerit": {
+    "stop_id": "18",
+    "stop_name": "Akunnerit",
+    "stop_ref": "18",
+    "osm_name": "Akunnerit",
+    "lat": 64.1854091,
+    "lon": -51.7215394
+  },
+  "19. Nukalloq": {
+    "stop_id": "19",
+    "stop_name": "Nukalloq",
+    "stop_ref": "19",
+    "osm_name": "Aqqaluks plads",
+    "lat": 64.1837216,
+    "lon": -51.7217664
+  },
+  "2. Nunggarut": {
+    "stop_id": "2",
+    "stop_name": "Nunggarut",
+    "stop_ref": "2",
+    "osm_name": "Nunngarut",
+    "lat": 64.1848662,
+    "lon": -51.7042035
+  },
+  "24. Narsarsuaq": {
+    "stop_id": "24",
+    "stop_name": "Narsarsuaq",
+    "stop_ref": "24",
+    "osm_name": "Narsarsuaq",
+    "lat": 64.1772336,
+    "lon": -51.7299424
+  },
+  "27. Tuujuk": {
+    "stop_id": "27",
+    "stop_name": "Tuujuk",
+    "stop_ref": "27",
+    "osm_name": "Tuujuk",
+    "lat": 64.1718429,
+    "lon": -51.7348946
+  },
+  "28. Rede etagehuse": {
+    "stop_id": "28",
+    "stop_name": "Rede etagehuse",
+    "stop_ref": "28",
+    "osm_name": "Røde etagehuse",
+    "lat": 64.1706171,
+    "lon": -51.7314713
+  },
+  "3. Illorput": {
+    "stop_id": "3",
+    "stop_name": "Illorput",
+    "stop_ref": "3",
+    "osm_name": "Illorput",
+    "lat": 64.1807825,
+    "lon": -51.7064831
+  },
+  "35. Qernertungaanuit": {
+    "stop_id": "35",
+    "stop_name": "Qernertungaanuit",
+    "stop_ref": "35",
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "35. Qernertunnguit": {
+    "stop_id": "35",
+    "stop_name": "Qernertunnguit",
+    "stop_ref": "35",
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "36. Atertaq": {
+    "stop_id": "36",
+    "stop_name": "Atertaq",
+    "stop_ref": "36",
+    "osm_name": "Atertaq",
+    "lat": 64.1890918,
+    "lon": -51.7034039
+  },
+  "37. Ilimmarfik": {
+    "stop_id": "37",
+    "stop_name": "Ilimmarfik",
+    "stop_ref": "37",
+    "osm_name": "Illimarfik",
+    "lat": 64.1918374,
+    "lon": -51.6955149
+  },
+  "38. Nukappikuluk": {
+    "stop_id": "38",
+    "stop_name": "Nukappikuluk",
+    "stop_ref": "38",
+    "osm_name": "Siaqqinneq Nukappiakkuluk",
+    "lat": 64.194978,
+    "lon": -51.6825175
+  },
+  "39. Napasuliaq": {
+    "stop_id": "39",
+    "stop_name": "Napasuliaq",
+    "stop_ref": "39",
+    "osm_name": "Nuuk Lufthavn",
+    "lat": 64.1840786,
+    "lon": -51.6761797
+  },
+  "4. Nigerleq": {
+    "stop_id": "4",
+    "stop_name": "Nigerleq",
+    "stop_ref": "4",
+    "osm_name": "Nigerleq",
+    "lat": 64.177881,
+    "lon": -51.7123103
+  },
+  "40. Air Greenland adm.": {
+    "stop_id": "40",
+    "stop_name": "Air Greenland adm.",
+    "stop_ref": "40",
+    "osm_name": "Air Greenland Adm.",
+    "lat": 64.1902612,
+    "lon": -51.6712327
+  },
+  "400-ralik": {
+    "stop_id": "400-ralik",
+    "stop_name": "400-ralik",
+    "stop_ref": null,
+    "osm_name": "400-rtalik",
+    "lat": 64.1785,
+    "lon": -51.7161956
+  },
+  "41. Asiarpak": {
+    "stop_id": "41",
+    "stop_name": "Asiarpak",
+    "stop_ref": "41",
+    "osm_name": "Asiarpak",
+    "lat": 64.1740078,
+    "lon": -51.6685965
+  },
+  "46. Qattaaq": {
+    "stop_id": "46",
+    "stop_name": "Qattaaq",
+    "stop_ref": "46",
+    "osm_name": "Qattaaq",
+    "lat": 64.1852238,
+    "lon": -51.7026971
+  },
+  "46. Qattaaq (2)": {
+    "stop_id": "46",
+    "stop_name": "Qattaaq (2)",
+    "stop_ref": "46",
+    "osm_name": "Qattaaq",
+    "lat": 64.1852238,
+    "lon": -51.7026971
+  },
+  "47. Naluttarfik Malik": {
+    "stop_id": "47",
+    "stop_name": "Naluttarfik Malik",
+    "stop_ref": "47",
+    "osm_name": "Naluttarfik Malik",
+    "lat": 64.185242,
+    "lon": -51.7027802
+  },
+  "47. Naluttarfik Malik (2)": {
+    "stop_id": "47",
+    "stop_name": "Naluttarfik Malik (2)",
+    "stop_ref": "47",
+    "osm_name": "Naluttarfik Malik",
+    "lat": 64.185242,
+    "lon": -51.7027802
+  },
+  "48. Ilimmarfik": {
+    "stop_id": "48",
+    "stop_name": "Ilimmarfik",
+    "stop_ref": "48",
+    "osm_name": "Illimarfik",
+    "lat": 64.1918374,
+    "lon": -51.6955149
+  },
+  "49. Manguaraq": {
+    "stop_id": "49",
+    "stop_name": "Manguaraq",
+    "stop_ref": "49",
+    "osm_name": "Mannguaraq",
+    "lat": 64.1887455,
+    "lon": -51.6968129
+  },
+  "5. N.I.": {
+    "stop_id": "5",
+    "stop_name": "N.I.",
+    "stop_ref": "5",
+    "osm_name": "N.I.",
+    "lat": 64.1719853,
+    "lon": -51.7353307
+  },
+  "5. Sangoriaq": {
+    "stop_id": "5",
+    "stop_name": "Sangoriaq",
+    "stop_ref": "5",
+    "osm_name": "Sangoriaq",
+    "lat": 64.1818086,
+    "lon": -51.710891
+  },
+  "50. Tikusaaq": {
+    "stop_id": "50",
+    "stop_name": "Tikusaaq",
+    "stop_ref": "50",
+    "osm_name": "Tikiusaaq",
+    "lat": 64.1731294,
+    "lon": -51.6674555
+  },
+  "52. 400-ralik": {
+    "stop_id": "52",
+    "stop_name": "400-ralik",
+    "stop_ref": "52",
+    "osm_name": "400-rtalik",
+    "lat": 64.1785,
+    "lon": -51.7161956
+  },
+  "54. Atuarfik Hans Lynge": {
+    "stop_id": "54",
+    "stop_name": "Atuarfik Hans Lynge",
+    "stop_ref": "54",
+    "osm_name": "Atuarfik Hans Lyngip",
+    "lat": 64.1693574,
+    "lon": -51.6685046
+  },
+  "56. Suloraq": {
+    "stop_id": "56",
+    "stop_name": "Suloraq",
+    "stop_ref": "56",
+    "osm_name": "Suloraq",
+    "lat": 64.1646099,
+    "lon": -51.6761708
+  },
+  "57. Unaaq Kitaa": {
+    "stop_id": "57",
+    "stop_name": "Unaaq Kitaa",
+    "stop_ref": "57",
+    "osm_name": "Unaaq Kitaa",
+    "lat": 64.1647922,
+    "lon": -51.6790813
+  },
+  "58. Nuuk Center": {
+    "stop_id": "58",
+    "stop_name": "Nuuk Center",
+    "stop_ref": "58",
+    "osm_name": "Nuuk Center",
+    "lat": 64.178807,
+    "lon": -51.739984
+  },
+  "59. Narsarviaq": {
+    "stop_id": "59",
+    "stop_name": "Narsarviaq",
+    "stop_ref": "59",
+    "osm_name": "Narsarviaq",
+    "lat": 64.183062,
+    "lon": -51.7042744
+  },
+  "6. Nuniaffik": {
+    "stop_id": "6",
+    "stop_name": "Nuniaffik",
+    "stop_ref": "6",
+    "osm_name": "Nuniaffik",
+    "lat": 64.1862426,
+    "lon": -51.7089531
+  },
+  "60. Igimaq": {
+    "stop_id": "60",
+    "stop_name": "Igimaq",
+    "stop_ref": "60",
+    "osm_name": "Igimaq",
+    "lat": 64.1679619,
+    "lon": -51.6775602
+  },
+  "61. Unaaq": {
+    "stop_id": "61",
+    "stop_name": "Unaaq",
+    "stop_ref": "61",
+    "osm_name": "Unaaq",
+    "lat": 64.1704197,
+    "lon": -51.6677044
+  },
+  "62. Kommuneqarfik": {
+    "stop_id": "62",
+    "stop_name": "Kommuneqarfik",
+    "stop_ref": "62",
+    "osm_name": "Kommuneqarfik",
+    "lat": 64.1763056,
+    "lon": -51.7372485
+  },
+  "63. Maligiaq": {
+    "stop_id": "63",
+    "stop_name": "Maligiaq",
+    "stop_ref": "63",
+    "osm_name": "Maligiaq",
+    "lat": 64.1840093,
+    "lon": -51.6980487
+  },
+  "64. Pukuffik": {
+    "stop_id": "64",
+    "stop_name": "Pukuffik",
+    "stop_ref": "64",
+    "osm_name": "Pukuffik",
+    "lat": 64.1833869,
+    "lon": -51.6966426
+  },
+  "66. Mittarfik / Lufthavn": {
+    "stop_id": "66",
+    "stop_name": "Mittarfik / Lufthavn",
+    "stop_ref": "66",
+    "osm_name": "Nuuk Lufthavn",
+    "lat": 64.1842948,
+    "lon": -51.6760389
+  },
+  "67. Isertitsiviit": {
+    "stop_id": "67",
+    "stop_name": "Isertitsiviit",
+    "stop_ref": "67",
+    "osm_name": "Isertitsiviit",
+    "lat": 64.2005526,
+    "lon": -51.6641745
+  },
+  "69. Qernertanut stop 1": {
+    "stop_id": "69",
+    "stop_name": "Qernertanut stop 1",
+    "stop_ref": "69",
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "7. Qajaasat": {
+    "stop_id": "7",
+    "stop_name": "Qajaasat",
+    "stop_ref": "7",
+    "osm_name": "Qajaasat",
+    "lat": 64.1917657,
+    "lon": -51.7101358
+  },
+  "7. Qajaasat (2)": {
+    "stop_id": "7",
+    "stop_name": "Qajaasat (2)",
+    "stop_ref": "7",
+    "osm_name": "Qajaasat",
+    "lat": 64.1917657,
+    "lon": -51.7101358
+  },
+  "70. Qernertanut stop 3": {
+    "stop_id": "70",
+    "stop_name": "Qernertanut stop 3",
+    "stop_ref": "70",
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "70b. Qernertanut stop 2": {
+    "stop_id": "70b",
+    "stop_name": "Qernertanut stop 2",
+    "stop_ref": "70b",
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "8. Paarnat": {
+    "stop_id": "8",
+    "stop_name": "Paarnat",
+    "stop_ref": "8",
+    "osm_name": "Paarnat",
+    "lat": 64.1886949,
+    "lon": -51.7138816
+  },
+  "9. Eqalugalinnguit Tasiat": {
+    "stop_id": "9",
+    "stop_name": "Eqalugalinnguit Tasiat",
+    "stop_ref": "9",
+    "osm_name": "Eqalugalinnguit Tasiat",
+    "lat": 64.1852719,
+    "lon": -51.7216318
+  },
+  "Air Greenland adm.": {
+    "stop_id": "Air Greenland adm.",
+    "stop_name": "Air Greenland adm.",
+    "stop_ref": null,
+    "osm_name": "Air Greenland Adm.",
+    "lat": 64.190269,
+    "lon": -51.6712899
+  },
+  "Akunnerit": {
+    "stop_id": "Akunnerit",
+    "stop_name": "Akunnerit",
+    "stop_ref": null,
+    "osm_name": "Akunnerit",
+    "lat": 64.1853992,
+    "lon": -51.7214292
+  },
+  "Atertaq": {
+    "stop_id": "Atertaq",
+    "stop_name": "Atertaq",
+    "stop_ref": null,
+    "osm_name": "Atertaq",
+    "lat": 64.1890615,
+    "lon": -51.7033524
+  },
+  "B. Nuup Qeqqa": {
+    "stop_id": "B",
+    "stop_name": "Nuup Qeqqa",
+    "stop_ref": "B",
+    "osm_name": "Nuup Qeqqa",
+    "lat": 64.1750992,
+    "lon": -51.7367068
+  },
+  "D. H.J.Rinksvej": {
+    "stop_id": "D",
+    "stop_name": "H.J.Rinksvej",
+    "stop_ref": "D",
+    "osm_name": "H.J. Rinksvej",
+    "lat": 64.1774154,
+    "lon": -51.7310545
+  },
+  "Eqalugalinnguit": {
+    "stop_id": "Eqalugalinnguit",
+    "stop_name": "Eqalugalinnguit",
+    "stop_ref": null,
+    "osm_name": "Eqalugalinnguit",
+    "lat": 64.1886918,
+    "lon": -51.711657
+  },
+  "Eqalugalinnguit Tasiat": {
+    "stop_id": "Eqalugalinnguit Tasiat",
+    "stop_name": "Eqalugalinnguit Tasiat",
+    "stop_ref": null,
+    "osm_name": "Eqalugalinnguit Tasiat",
+    "lat": 64.1852934,
+    "lon": -51.7217526
+  },
+  "Ilimmarfik": {
+    "stop_id": "Ilimmarfik",
+    "stop_name": "Ilimmarfik",
+    "stop_ref": null,
+    "osm_name": "Illimarfik",
+    "lat": 64.1918374,
+    "lon": -51.6955149
+  },
+  "Illorput": {
+    "stop_id": "Illorput",
+    "stop_name": "Illorput",
+    "stop_ref": null,
+    "osm_name": "Illorput",
+    "lat": 64.1808112,
+    "lon": -51.7065587
+  },
+  "Isertitsiviit": {
+    "stop_id": "Isertitsiviit",
+    "stop_name": "Isertitsiviit",
+    "stop_ref": null,
+    "osm_name": "Isertitsiviit",
+    "lat": 64.2005526,
+    "lon": -51.6641745
+  },
+  "M. Katersortarfik": {
+    "stop_id": "M",
+    "stop_name": "Katersortarfik",
+    "stop_ref": "M",
+    "osm_name": "Katersortafik",
+    "lat": 64.1735117,
+    "lon": -51.7380604
+  },
+  "Mittarfik / Lufthavn": {
+    "stop_id": "Mittarfik / Lufthavn",
+    "stop_name": "Mittarfik / Lufthavn",
+    "stop_ref": null,
+    "osm_name": "Nuuk Lufthavn",
+    "lat": 64.1842948,
+    "lon": -51.6760389
+  },
+  "Napasuliaq": {
+    "stop_id": "Napasuliaq",
+    "stop_name": "Napasuliaq",
+    "stop_ref": null,
+    "osm_name": "Nuuk Lufthavn",
+    "lat": 64.1840786,
+    "lon": -51.6761797
+  },
+  "Narsankaaq": {
+    "stop_id": "Narsankaaq",
+    "stop_name": "Narsankaaq",
+    "stop_ref": null,
+    "osm_name": "Narsarviaq",
+    "lat": 64.183062,
+    "lon": -51.7042744
+  },
+  "Nigerleq": {
+    "stop_id": "Nigerleq",
+    "stop_name": "Nigerleq",
+    "stop_ref": null,
+    "osm_name": "Nigerleq",
+    "lat": 64.1779202,
+    "lon": -51.7122595
+  },
+  "Nukappikuluk": {
+    "stop_id": "Nukappikuluk",
+    "stop_name": "Nukappikuluk",
+    "stop_ref": null,
+    "osm_name": "Siaqqinneq Nukappiakkuluk",
+    "lat": 64.194978,
+    "lon": -51.6825175
+  },
+  "Nunggarut": {
+    "stop_id": "Nunggarut",
+    "stop_name": "Nunggarut",
+    "stop_ref": null,
+    "osm_name": "Nunngarut",
+    "lat": 64.1848662,
+    "lon": -51.7042035
+  },
+  "Nuniaffik": {
+    "stop_id": "Nuniaffik",
+    "stop_name": "Nuniaffik",
+    "stop_ref": null,
+    "osm_name": "Nuniaffik",
+    "lat": 64.1862133,
+    "lon": -51.7088972
+  },
+  "Paarnat": {
+    "stop_id": "Paarnat",
+    "stop_name": "Paarnat",
+    "stop_ref": null,
+    "osm_name": "Paarnat",
+    "lat": 64.1887543,
+    "lon": -51.7138811
+  },
+  "Pukuffik": {
+    "stop_id": "Pukuffik",
+    "stop_name": "Pukuffik",
+    "stop_ref": null,
+    "osm_name": "Pukuffik",
+    "lat": 64.1834291,
+    "lon": -51.6965749
+  },
+  "Qatserisut": {
+    "stop_id": "Qatserisut",
+    "stop_name": "Qatserisut",
+    "stop_ref": null,
+    "osm_name": "Qatserisut",
+    "lat": 64.1704783,
+    "lon": -51.7312381
+  },
+  "Qattaaq": {
+    "stop_id": "Qattaaq",
+    "stop_name": "Qattaaq",
+    "stop_ref": null,
+    "osm_name": "Qattaaq",
+    "lat": 64.1852803,
+    "lon": -51.7026671
+  },
+  "Qernertungaanuit": {
+    "stop_id": "Qernertungaanuit",
+    "stop_name": "Qernertungaanuit",
+    "stop_ref": null,
+    "osm_name": "Qernertunnguanut",
+    "lat": 64.1886735,
+    "lon": -51.7243329
+  },
+  "Sangoriaq": {
+    "stop_id": "Sangoriaq",
+    "stop_name": "Sangoriaq",
+    "stop_ref": null,
+    "osm_name": "Sangoriaq",
+    "lat": 64.1817938,
+    "lon": -51.7107802
+  },
+  "Sarfaannguit": {
+    "stop_id": "Sarfaannguit",
+    "stop_name": "Sarfaannguit",
+    "stop_ref": null,
+    "osm_name": "Sarfaannguit",
+    "lat": 64.1794142,
+    "lon": -51.7224114
+  }
+}

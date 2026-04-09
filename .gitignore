@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+otp/greenland.osm.pbf
+otp/graph.obj
+data/stop_samples.json
+data/uncertain_stop_samples.json
